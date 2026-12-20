@@ -1,0 +1,5 @@
+# Depois do primeiro run verde, congele as versões exatas com `pip freeze` para builds reproduzíveis.
+supabase>=2.0,<3
+requests>=2.31
+feedparser>=6.0
+pypdf>=4.0
